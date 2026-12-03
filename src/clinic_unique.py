@@ -31,7 +31,12 @@ OUT = ROOT / "outputs" / "clinic"
 SAMPLE = 200
 
 # Sets of columns that look harmless one at a time, each of at most four columns.
-SETS = []  # TODO, at least three sets of at most four columns, and one of them has to make most appointments unique
+SETS = [
+    ["age", "sex"],                          # what a neighbour or a colleague knows
+    ["age", "sex", "site"],                  # ... and which site the patient uses
+    ["age", "sex", "site", "clinic"],        # ... and what kind of care they go for
+    ["site", "appt_date", "appt_hour"],      # what anybody who saw the patient in the waiting room knows
+]  # TODO, at least three sets of at most four columns, and one of them has to make most appointments unique
 
 
 def unique_on(df, columns):
@@ -53,7 +58,7 @@ def main():
     df = pd.read_csv(CLEAN)
 
     ids = sorted(df["patient_id"].unique())
-    candidates = None  # TODO, every id that somebody who held a hash would have to try, from what the dictionary says that an id looks like
+    candidates = range(10001, 11301)  # TODO, every id that somebody who held a hash would have to try, from what the dictionary says that an id looks like
     if candidates is None:
         sys.exit("Fill in the TODO line for candidates in main() first.")
     lookup = {hash_id(c): c for c in candidates}
