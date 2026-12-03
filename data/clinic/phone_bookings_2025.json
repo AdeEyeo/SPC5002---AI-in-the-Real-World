@@ -1,0 +1,4037 @@
+{
+ "system": "Reception phone log, 2025",
+ "calls": [
+  {
+   "logged_at": "2024-10-02T11:21:58Z",
+   "caller": {
+    "patient_ref": "10074"
+   },
+   "booking": {
+    "ref": "APT-100001",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-01-08T09:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-01-04",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-10-14T10:48:16Z",
+   "caller": {
+    "patient_ref": "10522"
+   },
+   "booking": {
+    "ref": "APT-100002",
+    "site": "MILLBROOK",
+    "clinic": "DERM",
+    "slot": "2025-01-21T09:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-01-15",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-10-18T16:15:15Z",
+   "caller": {
+    "patient_ref": "10349"
+   },
+   "booking": {
+    "ref": "APT-100003",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-01-21T13:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-01-15",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-03T14:52:38Z",
+   "caller": {
+    "patient_ref": "11121"
+   },
+   "booking": {
+    "ref": "APT-100014",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-01-06T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-13T10:35:10Z",
+   "caller": {
+    "patient_ref": "10595"
+   },
+   "booking": {
+    "ref": "APT-100033",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-01-24T12:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-22T11:02:44Z",
+   "caller": {
+    "patient_ref": "10132"
+   },
+   "booking": {
+    "ref": "APT-100046",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-01-06T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-24T13:57:56Z",
+   "caller": {
+    "patient_ref": "11128"
+   },
+   "booking": {
+    "ref": "APT-100058",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-01-17T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-27T13:15:05Z",
+   "caller": {
+    "patient_ref": "10241"
+   },
+   "booking": {
+    "ref": "APT-100071",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-01-22T12:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2024-12-30T14:37:03Z",
+   "caller": {
+    "patient_ref": "10180"
+   },
+   "booking": {
+    "ref": "APT-100086",
+    "site": "EASTFIELD",
+    "clinic": "COUNSEL",
+    "slot": "2025-02-07T09:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-01-01T13:29:38Z",
+   "caller": {
+    "patient_ref": "10883"
+   },
+   "booking": {
+    "ref": "APT-100101",
+    "site": "MILLBROOK",
+    "clinic": "DERM",
+    "slot": "2025-02-03T13:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-02T14:31:48Z",
+   "caller": {
+    "patient_ref": "10856"
+   },
+   "booking": {
+    "ref": "APT-100108",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-01-14T12:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-03T14:53:07Z",
+   "caller": {
+    "patient_ref": "10675"
+   },
+   "booking": {
+    "ref": "APT-100111",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-01-13T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-05T12:00:05Z",
+   "caller": {
+    "patient_ref": "10644"
+   },
+   "booking": {
+    "ref": "APT-100125",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-02-19T12:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-09T12:48:46Z",
+   "caller": {
+    "patient_ref": "10503"
+   },
+   "booking": {
+    "ref": "APT-100152",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-01-16T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-09T09:59:47Z",
+   "caller": {
+    "patient_ref": "10198"
+   },
+   "booking": {
+    "ref": "APT-100155",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-02-12T14:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-02-08",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-09T16:14:17Z",
+   "caller": {
+    "patient_ref": "10658"
+   },
+   "booking": {
+    "ref": "APT-100148",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-01-29T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-09T10:54:32Z",
+   "caller": {
+    "patient_ref": "10918"
+   },
+   "booking": {
+    "ref": "APT-100146",
+    "site": "WESTGATE",
+    "clinic": "DERM",
+    "slot": "2025-01-30T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-09T11:53:27Z",
+   "caller": {
+    "patient_ref": "10117"
+   },
+   "booking": {
+    "ref": "APT-100153",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-01-14T10:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-13T10:48:36Z",
+   "caller": {
+    "patient_ref": "10205"
+   },
+   "booking": {
+    "ref": "APT-100177",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-02-12T10:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-14T10:14:27Z",
+   "caller": {
+    "patient_ref": "10017"
+   },
+   "booking": {
+    "ref": "APT-100186",
+    "site": "STONEBRIDGE",
+    "clinic": "COUNSEL",
+    "slot": "2025-01-27T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-15T13:23:44Z",
+   "caller": {
+    "patient_ref": "10034"
+   },
+   "booking": {
+    "ref": "APT-100196",
+    "site": "MILLBROOK",
+    "clinic": "DERM",
+    "slot": "2025-02-24T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-16T16:10:30Z",
+   "caller": {
+    "patient_ref": "10767"
+   },
+   "booking": {
+    "ref": "APT-100201",
+    "site": "EASTFIELD",
+    "clinic": "BLOODS",
+    "slot": "2025-01-20T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-16T12:06:15Z",
+   "caller": {
+    "patient_ref": "10320"
+   },
+   "booking": {
+    "ref": "APT-100198",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-01-27T16:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-17T09:53:18Z",
+   "caller": {
+    "patient_ref": "10318"
+   },
+   "booking": {
+    "ref": "APT-100206",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-03-17T09:00:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-01-18T11:51:57Z",
+   "caller": {
+    "patient_ref": "11202"
+   },
+   "booking": {
+    "ref": "APT-100213",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-03-28T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-19T16:11:44Z",
+   "caller": {
+    "patient_ref": "11126"
+   },
+   "booking": {
+    "ref": "APT-100220",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-01-29T11:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-20T15:01:09Z",
+   "caller": {
+    "patient_ref": "10786"
+   },
+   "booking": {
+    "ref": "APT-100224",
+    "site": "STONEBRIDGE",
+    "clinic": "BLOODS",
+    "slot": "2025-01-22T12:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-21T12:28:50Z",
+   "caller": {
+    "patient_ref": "10441"
+   },
+   "booking": {
+    "ref": "APT-100233",
+    "site": "HARBOUR_RD",
+    "clinic": "COUNSEL",
+    "slot": "2025-02-19T15:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-01-21T14:36:16Z",
+   "caller": {
+    "patient_ref": "11204"
+   },
+   "booking": {
+    "ref": "APT-100235",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-01-22T12:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-22T15:32:30Z",
+   "caller": {
+    "patient_ref": "10773"
+   },
+   "booking": {
+    "ref": "APT-100241",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-02-18T09:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-01-27T16:33:06Z",
+   "caller": {
+    "patient_ref": "10843"
+   },
+   "booking": {
+    "ref": "APT-100281",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-02-19T08:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-30T15:18:18Z",
+   "caller": {
+    "patient_ref": "11085"
+   },
+   "booking": {
+    "ref": "APT-100303",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-02-06T16:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-02-05",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-01-31T12:06:31Z",
+   "caller": {
+    "patient_ref": "10289"
+   },
+   "booking": {
+    "ref": "APT-100312",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-02-21T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-02T14:34:34Z",
+   "caller": {
+    "patient_ref": "10532"
+   },
+   "booking": {
+    "ref": "APT-100327",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-19T13:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-02T15:47:41Z",
+   "caller": {
+    "patient_ref": "10989"
+   },
+   "booking": {
+    "ref": "APT-100325",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-17T17:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-02-03T11:17:44Z",
+   "caller": {
+    "patient_ref": "10511"
+   },
+   "booking": {
+    "ref": "APT-100328",
+    "site": "ASHBY",
+    "clinic": "COUNSEL",
+    "slot": "2025-02-20T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-04T14:26:12Z",
+   "caller": {
+    "patient_ref": "10819"
+   },
+   "booking": {
+    "ref": "APT-100334",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-03-26T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-05T15:54:01Z",
+   "caller": {
+    "patient_ref": "11035"
+   },
+   "booking": {
+    "ref": "APT-100342",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-27T09:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-06T10:49:32Z",
+   "caller": {
+    "patient_ref": "11035"
+   },
+   "booking": {
+    "ref": "APT-100356",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-18T17:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-06T13:12:12Z",
+   "caller": {
+    "patient_ref": "10880"
+   },
+   "booking": {
+    "ref": "APT-100351",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-02-11T16:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-09T10:54:33Z",
+   "caller": {
+    "patient_ref": "10740"
+   },
+   "booking": {
+    "ref": "APT-100374",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-02-18T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-12T15:17:43Z",
+   "caller": {
+    "patient_ref": "10860"
+   },
+   "booking": {
+    "ref": "APT-100393",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-20T09:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-13T14:29:55Z",
+   "caller": {
+    "patient_ref": "10672"
+   },
+   "booking": {
+    "ref": "APT-100399",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-02-19T10:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-14T14:08:25Z",
+   "caller": {
+    "patient_ref": "10948"
+   },
+   "booking": {
+    "ref": "APT-100411",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-25T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-15T15:59:21Z",
+   "caller": {
+    "patient_ref": "10813"
+   },
+   "booking": {
+    "ref": "APT-100415",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-03-07T15:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-17T15:28:13Z",
+   "caller": {
+    "patient_ref": "10183"
+   },
+   "booking": {
+    "ref": "APT-100424",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-02-24T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-17T15:38:09Z",
+   "caller": {
+    "patient_ref": "10854"
+   },
+   "booking": {
+    "ref": "APT-100431",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-03-18T14:00:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-02-17T15:14:41Z",
+   "caller": {
+    "patient_ref": "10020"
+   },
+   "booking": {
+    "ref": "APT-100432",
+    "site": "HARBOUR_RD",
+    "clinic": "COUNSEL",
+    "slot": "2025-03-05T17:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-02-19T16:38:57Z",
+   "caller": {
+    "patient_ref": "10443"
+   },
+   "booking": {
+    "ref": "APT-100438",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-03-07T10:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-20T16:16:51Z",
+   "caller": {
+    "patient_ref": "10128"
+   },
+   "booking": {
+    "ref": "APT-100447",
+    "site": "EASTFIELD",
+    "clinic": "COUNSEL",
+    "slot": "2025-03-03T17:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-20T13:42:42Z",
+   "caller": {
+    "patient_ref": "10535"
+   },
+   "booking": {
+    "ref": "APT-100444",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-03-14T09:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-20T14:54:57Z",
+   "caller": {
+    "patient_ref": "10255"
+   },
+   "booking": {
+    "ref": "APT-100446",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-02-27T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-21T11:32:22Z",
+   "caller": {
+    "patient_ref": "10208"
+   },
+   "booking": {
+    "ref": "APT-100452",
+    "site": "ASHBY",
+    "clinic": "DIABETES",
+    "slot": "2025-04-07T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-22T12:17:11Z",
+   "caller": {
+    "patient_ref": "11291"
+   },
+   "booking": {
+    "ref": "APT-100456",
+    "site": "MILLBROOK",
+    "clinic": "DERM",
+    "slot": "2025-04-01T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-23T10:00:36Z",
+   "caller": {
+    "patient_ref": "10761"
+   },
+   "booking": {
+    "ref": "APT-100469",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-03-28T14:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-25T12:04:40Z",
+   "caller": {
+    "patient_ref": "10730"
+   },
+   "booking": {
+    "ref": "APT-100485",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-03-19T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-26T12:31:43Z",
+   "caller": {
+    "patient_ref": "10532"
+   },
+   "booking": {
+    "ref": "APT-100495",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-03-05T14:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-03-04",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-02-27T13:11:26Z",
+   "caller": {
+    "patient_ref": "10561"
+   },
+   "booking": {
+    "ref": "APT-100496",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-03-07T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-02T16:20:35Z",
+   "caller": {
+    "patient_ref": "10535"
+   },
+   "booking": {
+    "ref": "APT-100511",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-03-07T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-05T11:51:05Z",
+   "caller": {
+    "patient_ref": "10443"
+   },
+   "booking": {
+    "ref": "APT-100533",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-04-08T09:00:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-03-07T15:21:41Z",
+   "caller": {
+    "patient_ref": "10171"
+   },
+   "booking": {
+    "ref": "APT-100542",
+    "site": "STONEBRIDGE",
+    "clinic": "BLOODS",
+    "slot": "2025-03-18T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-09T10:23:03Z",
+   "caller": {
+    "patient_ref": "10632"
+   },
+   "booking": {
+    "ref": "APT-100558",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-03-24T08:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-12T14:22:41Z",
+   "caller": {
+    "patient_ref": "11141"
+   },
+   "booking": {
+    "ref": "APT-100577",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-03-17T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-14T12:58:37Z",
+   "caller": {
+    "patient_ref": "11013"
+   },
+   "booking": {
+    "ref": "APT-100585",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-03-24T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-14T16:39:41Z",
+   "caller": {
+    "patient_ref": "10703"
+   },
+   "booking": {
+    "ref": "APT-100589",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-03-28T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-15T12:46:53Z",
+   "caller": {
+    "patient_ref": "10044"
+   },
+   "booking": {
+    "ref": "APT-100595",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-04-10T10:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-03-19T11:21:10Z",
+   "caller": {
+    "patient_ref": "10122"
+   },
+   "booking": {
+    "ref": "APT-100620",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-04-07T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-20T16:31:46Z",
+   "caller": {
+    "patient_ref": "10521"
+   },
+   "booking": {
+    "ref": "APT-100625",
+    "site": "STONEBRIDGE",
+    "clinic": "DIABETES",
+    "slot": "2025-04-24T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-20T15:08:11Z",
+   "caller": {
+    "patient_ref": "10919"
+   },
+   "booking": {
+    "ref": "APT-100628",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-04-17T09:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-03-22T12:55:28Z",
+   "caller": {
+    "patient_ref": "10983"
+   },
+   "booking": {
+    "ref": "APT-100634",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-03-26T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-22T16:49:47Z",
+   "caller": {
+    "patient_ref": "11292"
+   },
+   "booking": {
+    "ref": "APT-100638",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-03-27T17:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-22T10:32:09Z",
+   "caller": {
+    "patient_ref": "10232"
+   },
+   "booking": {
+    "ref": "APT-100639",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-03-27T12:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-24T12:09:51Z",
+   "caller": {
+    "patient_ref": "10884"
+   },
+   "booking": {
+    "ref": "APT-100663",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-04-25T15:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-04-21",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-26T14:33:51Z",
+   "caller": {
+    "patient_ref": "10752"
+   },
+   "booking": {
+    "ref": "APT-100674",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-04-16T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-26T09:37:36Z",
+   "caller": {
+    "patient_ref": "10248"
+   },
+   "booking": {
+    "ref": "APT-100680",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-05-02T14:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-04-29",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-26T16:49:07Z",
+   "caller": {
+    "patient_ref": "10406"
+   },
+   "booking": {
+    "ref": "APT-100683",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-04-03T13:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-03-26",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-28T09:54:54Z",
+   "caller": {
+    "patient_ref": "11292"
+   },
+   "booking": {
+    "ref": "APT-100694",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-03-31T17:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-30T12:50:11Z",
+   "caller": {
+    "patient_ref": "11270"
+   },
+   "booking": {
+    "ref": "APT-100708",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-06T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-30T16:17:49Z",
+   "caller": {
+    "patient_ref": "10461"
+   },
+   "booking": {
+    "ref": "APT-100710",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-04-16T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-30T12:03:24Z",
+   "caller": {
+    "patient_ref": "10703"
+   },
+   "booking": {
+    "ref": "APT-100713",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-04-16T14:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-04-14",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-30T13:09:44Z",
+   "caller": {
+    "patient_ref": "10712"
+   },
+   "booking": {
+    "ref": "APT-100707",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-05T12:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-03-30T15:10:40Z",
+   "caller": {
+    "patient_ref": "10528"
+   },
+   "booking": {
+    "ref": "APT-100706",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-04-01T13:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-01T11:36:03Z",
+   "caller": {
+    "patient_ref": "10923"
+   },
+   "booking": {
+    "ref": "APT-100735",
+    "site": "ASHBY",
+    "clinic": "DERM",
+    "slot": "2025-05-06T13:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-04-28",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-01T11:48:26Z",
+   "caller": {
+    "patient_ref": "10184"
+   },
+   "booking": {
+    "ref": "APT-100734",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-04-11T17:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-04T16:59:54Z",
+   "caller": {
+    "patient_ref": "10905"
+   },
+   "booking": {
+    "ref": "APT-100763",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-04-21T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-04T11:43:13Z",
+   "caller": {
+    "patient_ref": "10164"
+   },
+   "booking": {
+    "ref": "APT-100762",
+    "site": "MILLBROOK",
+    "clinic": "DERM",
+    "slot": "2025-05-08T13:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-05-04",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-04T14:03:42Z",
+   "caller": {
+    "patient_ref": "10175"
+   },
+   "booking": {
+    "ref": "APT-100761",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-04-30T13:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-06T13:27:10Z",
+   "caller": {
+    "patient_ref": "10319"
+   },
+   "booking": {
+    "ref": "APT-100768",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-04-28T09:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-08T15:27:29Z",
+   "caller": {
+    "patient_ref": "10814"
+   },
+   "booking": {
+    "ref": "APT-100786",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-04-28T14:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-08T15:48:07Z",
+   "caller": {
+    "patient_ref": "10640"
+   },
+   "booking": {
+    "ref": "APT-100784",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-04-25T11:30:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-11T16:04:25Z",
+   "caller": {
+    "patient_ref": "10123"
+   },
+   "booking": {
+    "ref": "APT-100800",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-12T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-13T15:21:40Z",
+   "caller": {
+    "patient_ref": "10948"
+   },
+   "booking": {
+    "ref": "APT-100813",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-04-21T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-13T16:08:24Z",
+   "caller": {
+    "patient_ref": "10209"
+   },
+   "booking": {
+    "ref": "APT-100809",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-04-21T14:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED_LATE",
+    "cancelled_on": "2025-04-21",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-15T12:40:18Z",
+   "caller": {
+    "patient_ref": "11192"
+   },
+   "booking": {
+    "ref": "APT-100818",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-04-25T11:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED_LATE",
+    "cancelled_on": "2025-04-25",
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-15T10:45:42Z",
+   "caller": {
+    "patient_ref": "11186"
+   },
+   "booking": {
+    "ref": "APT-100821",
+    "site": "STONEBRIDGE",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-05T13:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-17T16:15:37Z",
+   "caller": {
+    "patient_ref": "10331"
+   },
+   "booking": {
+    "ref": "APT-100836",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-04-23T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-17T15:03:22Z",
+   "caller": {
+    "patient_ref": "10496"
+   },
+   "booking": {
+    "ref": "APT-100837",
+    "site": "HARBOUR_RD",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-02T12:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-20T13:09:39Z",
+   "caller": {
+    "patient_ref": "10582"
+   },
+   "booking": {
+    "ref": "APT-100855",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-04-23T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-20T11:53:39Z",
+   "caller": {
+    "patient_ref": "10776"
+   },
+   "booking": {
+    "ref": "APT-100856",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-06T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-21T13:07:30Z",
+   "caller": {
+    "patient_ref": "10856"
+   },
+   "booking": {
+    "ref": "APT-100863",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-09T16:00:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-22T16:19:58Z",
+   "caller": {
+    "patient_ref": "10339"
+   },
+   "booking": {
+    "ref": "APT-100870",
+    "site": "STONEBRIDGE",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-28T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-25T09:18:52Z",
+   "caller": {
+    "patient_ref": "10938"
+   },
+   "booking": {
+    "ref": "APT-100887",
+    "site": "STONEBRIDGE",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-15T09:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-04-25T12:42:02Z",
+   "caller": {
+    "patient_ref": "10093"
+   },
+   "booking": {
+    "ref": "APT-100889",
+    "site": "ASHBY",
+    "clinic": "DIABETES",
+    "slot": "2025-06-05T11:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-25T15:31:45Z",
+   "caller": {
+    "patient_ref": "10589"
+   },
+   "booking": {
+    "ref": "APT-100890",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-04-28T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-28T09:09:36Z",
+   "caller": {
+    "patient_ref": "10111"
+   },
+   "booking": {
+    "ref": "APT-100912",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-05-08T16:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-05-05",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-04-29T11:39:59Z",
+   "caller": {
+    "patient_ref": "10113"
+   },
+   "booking": {
+    "ref": "APT-100931",
+    "site": "HARBOUR_RD",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-13T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-02T16:16:07Z",
+   "caller": {
+    "patient_ref": "10338"
+   },
+   "booking": {
+    "ref": "APT-100942",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-05-07T15:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-03T11:24:08Z",
+   "caller": {
+    "patient_ref": "10374"
+   },
+   "booking": {
+    "ref": "APT-100948",
+    "site": "EASTFIELD",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-21T14:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-03T14:32:39Z",
+   "caller": {
+    "patient_ref": "10136"
+   },
+   "booking": {
+    "ref": "APT-100950",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-05-20T15:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-04T12:58:20Z",
+   "caller": {
+    "patient_ref": "11102"
+   },
+   "booking": {
+    "ref": "APT-100956",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-05-08T08:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-06T16:09:17Z",
+   "caller": {
+    "patient_ref": "10231"
+   },
+   "booking": {
+    "ref": "APT-100972",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-06-03T16:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-05-06T11:44:01Z",
+   "caller": {
+    "patient_ref": "11168"
+   },
+   "booking": {
+    "ref": "APT-100971",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-05-14T15:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-07T12:36:25Z",
+   "caller": {
+    "patient_ref": "11300"
+   },
+   "booking": {
+    "ref": "APT-100981",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-05-28T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-07T16:53:23Z",
+   "caller": {
+    "patient_ref": "10804"
+   },
+   "booking": {
+    "ref": "APT-100976",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-05-27T10:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-07T11:52:24Z",
+   "caller": {
+    "patient_ref": "11300"
+   },
+   "booking": {
+    "ref": "APT-100975",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-05-28T16:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-09T09:57:19Z",
+   "caller": {
+    "patient_ref": "10911"
+   },
+   "booking": {
+    "ref": "APT-100995",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-05-29T08:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED_LATE",
+    "cancelled_on": "2025-05-29",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-11T15:48:21Z",
+   "caller": {
+    "patient_ref": "10828"
+   },
+   "booking": {
+    "ref": "APT-101003",
+    "site": "EASTFIELD",
+    "clinic": "BLOODS",
+    "slot": "2025-05-13T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-13T09:45:14Z",
+   "caller": {
+    "patient_ref": "10480"
+   },
+   "booking": {
+    "ref": "APT-101018",
+    "site": "ASHBY",
+    "clinic": "DIABETES",
+    "slot": "2025-06-20T11:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-14T10:06:19Z",
+   "caller": {
+    "patient_ref": "10620"
+   },
+   "booking": {
+    "ref": "APT-101028",
+    "site": "ASHBY",
+    "clinic": "BLOODS",
+    "slot": "2025-05-16T12:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-15T16:38:44Z",
+   "caller": {
+    "patient_ref": "10380"
+   },
+   "booking": {
+    "ref": "APT-101032",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-05-29T14:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-17T13:04:21Z",
+   "caller": {
+    "patient_ref": "10785"
+   },
+   "booking": {
+    "ref": "APT-101046",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-05-28T17:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-19T10:14:56Z",
+   "caller": {
+    "patient_ref": "10198"
+   },
+   "booking": {
+    "ref": "APT-101065",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-05-30T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-20T10:21:28Z",
+   "caller": {
+    "patient_ref": "11125"
+   },
+   "booking": {
+    "ref": "APT-101072",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-05-21T08:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-23T10:53:03Z",
+   "caller": {
+    "patient_ref": "10544"
+   },
+   "booking": {
+    "ref": "APT-101090",
+    "site": "STONEBRIDGE",
+    "clinic": "DIABETES",
+    "slot": "2025-07-17T10:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-07-08",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-05-27T16:04:00Z",
+   "caller": {
+    "patient_ref": "10475"
+   },
+   "booking": {
+    "ref": "APT-101111",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-06-11T13:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-01T10:41:49Z",
+   "caller": {
+    "patient_ref": "10675"
+   },
+   "booking": {
+    "ref": "APT-101137",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-06-06T12:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-01T12:25:43Z",
+   "caller": {
+    "patient_ref": "10461"
+   },
+   "booking": {
+    "ref": "APT-101140",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-07-03T13:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-01T11:35:20Z",
+   "caller": {
+    "patient_ref": "10998"
+   },
+   "booking": {
+    "ref": "APT-101141",
+    "site": "STONEBRIDGE",
+    "clinic": "PHYSIO",
+    "slot": "2025-06-05T08:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-02T09:12:21Z",
+   "caller": {
+    "patient_ref": "10886"
+   },
+   "booking": {
+    "ref": "APT-101147",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-06-04T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-04T11:10:30Z",
+   "caller": {
+    "patient_ref": "10324"
+   },
+   "booking": {
+    "ref": "APT-101157",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-06-12T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-05T15:44:22Z",
+   "caller": {
+    "patient_ref": "11203"
+   },
+   "booking": {
+    "ref": "APT-101165",
+    "site": "STONEBRIDGE",
+    "clinic": "PHYSIO",
+    "slot": "2025-06-25T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-06T11:06:20Z",
+   "caller": {
+    "patient_ref": "11128"
+   },
+   "booking": {
+    "ref": "APT-101169",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-06-20T10:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-08T13:39:32Z",
+   "caller": {
+    "patient_ref": "11023"
+   },
+   "booking": {
+    "ref": "APT-101180",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-06-27T16:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-09T16:03:45Z",
+   "caller": {
+    "patient_ref": "10651"
+   },
+   "booking": {
+    "ref": "APT-101185",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-06-27T13:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-06-25",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-10T12:15:58Z",
+   "caller": {
+    "patient_ref": "10104"
+   },
+   "booking": {
+    "ref": "APT-101198",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-06-27T14:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-06-16T12:15:49Z",
+   "caller": {
+    "patient_ref": "10535"
+   },
+   "booking": {
+    "ref": "APT-101238",
+    "site": "STONEBRIDGE",
+    "clinic": "DIABETES",
+    "slot": "2025-07-03T13:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-06-16T09:37:50Z",
+   "caller": {
+    "patient_ref": "10521"
+   },
+   "booking": {
+    "ref": "APT-101236",
+    "site": "STONEBRIDGE",
+    "clinic": "PHYSIO",
+    "slot": "2025-07-09T13:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-17T12:46:20Z",
+   "caller": {
+    "patient_ref": "10429"
+   },
+   "booking": {
+    "ref": "APT-101243",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-06-27T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-17T13:42:55Z",
+   "caller": {
+    "patient_ref": "10143"
+   },
+   "booking": {
+    "ref": "APT-101241",
+    "site": "EASTFIELD",
+    "clinic": "COUNSEL",
+    "slot": "2025-07-16T17:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-18T16:01:04Z",
+   "caller": {
+    "patient_ref": "10169"
+   },
+   "booking": {
+    "ref": "APT-101250",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-07-03T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-20T11:50:45Z",
+   "caller": {
+    "patient_ref": "11200"
+   },
+   "booking": {
+    "ref": "APT-101262",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-07-14T10:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-23T09:30:33Z",
+   "caller": {
+    "patient_ref": "10467"
+   },
+   "booking": {
+    "ref": "APT-101275",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-06-25T16:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-24T13:25:52Z",
+   "caller": {
+    "patient_ref": "10452"
+   },
+   "booking": {
+    "ref": "APT-101284",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-06-30T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-28T10:39:00Z",
+   "caller": {
+    "patient_ref": "10734"
+   },
+   "booking": {
+    "ref": "APT-101303",
+    "site": "STONEBRIDGE",
+    "clinic": "DERM",
+    "slot": "2025-07-25T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-28T16:08:16Z",
+   "caller": {
+    "patient_ref": "10844"
+   },
+   "booking": {
+    "ref": "APT-101302",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-08-05T14:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-28T10:13:37Z",
+   "caller": {
+    "patient_ref": "10959"
+   },
+   "booking": {
+    "ref": "APT-101310",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-07-01T16:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-29T12:24:13Z",
+   "caller": {
+    "patient_ref": "11045"
+   },
+   "booking": {
+    "ref": "APT-101313",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-07-03T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-06-30T11:26:24Z",
+   "caller": {
+    "patient_ref": "10714"
+   },
+   "booking": {
+    "ref": "APT-101315",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-08-04T08:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-01T12:17:24Z",
+   "caller": {
+    "patient_ref": "11122"
+   },
+   "booking": {
+    "ref": "APT-101326",
+    "site": "ASHBY",
+    "clinic": "DIABETES",
+    "slot": "2025-08-05T09:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-08-04",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-02T14:33:22Z",
+   "caller": {
+    "patient_ref": "10938"
+   },
+   "booking": {
+    "ref": "APT-101329",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-07-16T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-04T14:53:26Z",
+   "caller": {
+    "patient_ref": "11258"
+   },
+   "booking": {
+    "ref": "APT-101343",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-08T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-05T11:12:36Z",
+   "caller": {
+    "patient_ref": "10505"
+   },
+   "booking": {
+    "ref": "APT-101351",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-07-25T15:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-07T13:04:51Z",
+   "caller": {
+    "patient_ref": "11242"
+   },
+   "booking": {
+    "ref": "APT-101370",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-07-31T15:30:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-09T14:38:31Z",
+   "caller": {
+    "patient_ref": "10262"
+   },
+   "booking": {
+    "ref": "APT-101377",
+    "site": "WESTGATE",
+    "clinic": "DERM",
+    "slot": "2025-08-13T14:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-10T12:07:29Z",
+   "caller": {
+    "patient_ref": "10832"
+   },
+   "booking": {
+    "ref": "APT-101390",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-07-28T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-11T11:07:38Z",
+   "caller": {
+    "patient_ref": "10668"
+   },
+   "booking": {
+    "ref": "APT-101394",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-07-17T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-12T10:16:50Z",
+   "caller": {
+    "patient_ref": "10364"
+   },
+   "booking": {
+    "ref": "APT-101404",
+    "site": "EASTFIELD",
+    "clinic": "BLOODS",
+    "slot": "2025-07-15T12:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED_LATE",
+    "cancelled_on": "2025-07-15",
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-12T14:08:43Z",
+   "caller": {
+    "patient_ref": "10449"
+   },
+   "booking": {
+    "ref": "APT-101402",
+    "site": "ASHBY",
+    "clinic": "BLOODS",
+    "slot": "2025-07-21T08:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-07-12",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-15T12:01:27Z",
+   "caller": {
+    "patient_ref": "11015"
+   },
+   "booking": {
+    "ref": "APT-101423",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-07-18T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-15T11:48:41Z",
+   "caller": {
+    "patient_ref": "11102"
+   },
+   "booking": {
+    "ref": "APT-101424",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-10-23T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-16T13:19:39Z",
+   "caller": {
+    "patient_ref": "10084"
+   },
+   "booking": {
+    "ref": "APT-101433",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-07-23T15:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-16T13:07:12Z",
+   "caller": {
+    "patient_ref": "10552"
+   },
+   "booking": {
+    "ref": "APT-101431",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-08-14T08:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-16T09:21:19Z",
+   "caller": {
+    "patient_ref": "10017"
+   },
+   "booking": {
+    "ref": "APT-101436",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-07-23T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-18T12:04:35Z",
+   "caller": {
+    "patient_ref": "10272"
+   },
+   "booking": {
+    "ref": "APT-101447",
+    "site": "MILLBROOK",
+    "clinic": "COUNSEL",
+    "slot": "2025-07-31T16:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED_LATE",
+    "cancelled_on": "2025-07-31",
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-20T12:08:51Z",
+   "caller": {
+    "patient_ref": "11220"
+   },
+   "booking": {
+    "ref": "APT-101468",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-09-05T14:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-22T14:54:01Z",
+   "caller": {
+    "patient_ref": "10538"
+   },
+   "booking": {
+    "ref": "APT-101480",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-21T17:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-24T09:11:05Z",
+   "caller": {
+    "patient_ref": "10233"
+   },
+   "booking": {
+    "ref": "APT-101495",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-09-08T09:30:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-24T10:06:18Z",
+   "caller": {
+    "patient_ref": "10072"
+   },
+   "booking": {
+    "ref": "APT-101499",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-08-05T13:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-08-03",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-25T10:15:06Z",
+   "caller": {
+    "patient_ref": "10182"
+   },
+   "booking": {
+    "ref": "APT-101506",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-07-31T09:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-07-26",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-26T10:53:39Z",
+   "caller": {
+    "patient_ref": "10670"
+   },
+   "booking": {
+    "ref": "APT-101511",
+    "site": "STONEBRIDGE",
+    "clinic": "DERM",
+    "slot": "2025-09-19T08:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-07-26T11:30:42Z",
+   "caller": {
+    "patient_ref": "10262"
+   },
+   "booking": {
+    "ref": "APT-101513",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-14T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-26T15:12:24Z",
+   "caller": {
+    "patient_ref": "10712"
+   },
+   "booking": {
+    "ref": "APT-101517",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-08-08T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-27T10:03:03Z",
+   "caller": {
+    "patient_ref": "11060"
+   },
+   "booking": {
+    "ref": "APT-101527",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-08-06T13:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-28T10:06:19Z",
+   "caller": {
+    "patient_ref": "11190"
+   },
+   "booking": {
+    "ref": "APT-101530",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-08T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-07-29T11:33:57Z",
+   "caller": {
+    "patient_ref": "10268"
+   },
+   "booking": {
+    "ref": "APT-101533",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-08-26T13:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-04T15:48:28Z",
+   "caller": {
+    "patient_ref": "10929"
+   },
+   "booking": {
+    "ref": "APT-101579",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-09-01T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-08-05T14:32:28Z",
+   "caller": {
+    "patient_ref": "10279"
+   },
+   "booking": {
+    "ref": "APT-101585",
+    "site": "EASTFIELD",
+    "clinic": "BLOODS",
+    "slot": "2025-08-15T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-09T13:01:30Z",
+   "caller": {
+    "patient_ref": "10467"
+   },
+   "booking": {
+    "ref": "APT-101620",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-28T11:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-10T11:28:22Z",
+   "caller": {
+    "patient_ref": "10443"
+   },
+   "booking": {
+    "ref": "APT-101625",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-09-03T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-10T10:47:48Z",
+   "caller": {
+    "patient_ref": "10984"
+   },
+   "booking": {
+    "ref": "APT-101628",
+    "site": "STONEBRIDGE",
+    "clinic": "BLOODS",
+    "slot": "2025-08-13T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-12T12:44:44Z",
+   "caller": {
+    "patient_ref": "10897"
+   },
+   "booking": {
+    "ref": "APT-101637",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-09-04T08:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-09-03",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-12T12:57:00Z",
+   "caller": {
+    "patient_ref": "10584"
+   },
+   "booking": {
+    "ref": "APT-101638",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-10-06T16:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-14T16:53:54Z",
+   "caller": {
+    "patient_ref": "11272"
+   },
+   "booking": {
+    "ref": "APT-101655",
+    "site": "STONEBRIDGE",
+    "clinic": "BLOODS",
+    "slot": "2025-08-19T10:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-08-16",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-15T14:40:43Z",
+   "caller": {
+    "patient_ref": "10702"
+   },
+   "booking": {
+    "ref": "APT-101664",
+    "site": "ASHBY",
+    "clinic": "DIABETES",
+    "slot": "2025-10-01T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-17T09:10:04Z",
+   "caller": {
+    "patient_ref": "10582"
+   },
+   "booking": {
+    "ref": "APT-101674",
+    "site": "EASTFIELD",
+    "clinic": "BLOODS",
+    "slot": "2025-08-21T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-18T11:55:54Z",
+   "caller": {
+    "patient_ref": "11021"
+   },
+   "booking": {
+    "ref": "APT-101679",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-08-21T13:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-19T12:19:08Z",
+   "caller": {
+    "patient_ref": "10429"
+   },
+   "booking": {
+    "ref": "APT-101689",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-08-28T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-19T09:50:21Z",
+   "caller": {
+    "patient_ref": "10832"
+   },
+   "booking": {
+    "ref": "APT-101686",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-09-19T08:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-22T12:03:43Z",
+   "caller": {
+    "patient_ref": "11074"
+   },
+   "booking": {
+    "ref": "APT-101712",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-08-27T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-25T11:12:05Z",
+   "caller": {
+    "patient_ref": "10480"
+   },
+   "booking": {
+    "ref": "APT-101728",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-09-01T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-26T14:19:43Z",
+   "caller": {
+    "patient_ref": "10401"
+   },
+   "booking": {
+    "ref": "APT-101741",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-09-08T13:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-27T10:21:23Z",
+   "caller": {
+    "patient_ref": "10054"
+   },
+   "booking": {
+    "ref": "APT-101745",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-09-01T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-28T16:34:45Z",
+   "caller": {
+    "patient_ref": "10991"
+   },
+   "booking": {
+    "ref": "APT-101748",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-09-05T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-31T13:43:03Z",
+   "caller": {
+    "patient_ref": "10801"
+   },
+   "booking": {
+    "ref": "APT-101768",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-09-23T17:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-08-31T11:47:03Z",
+   "caller": {
+    "patient_ref": "11046"
+   },
+   "booking": {
+    "ref": "APT-101764",
+    "site": "STONEBRIDGE",
+    "clinic": "COUNSEL",
+    "slot": "2025-09-23T12:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-04T12:32:39Z",
+   "caller": {
+    "patient_ref": "10752"
+   },
+   "booking": {
+    "ref": "APT-101790",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-09-09T17:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-06T11:02:08Z",
+   "caller": {
+    "patient_ref": "10730"
+   },
+   "booking": {
+    "ref": "APT-101807",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-10T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-07T13:33:53Z",
+   "caller": {
+    "patient_ref": "10482"
+   },
+   "booking": {
+    "ref": "APT-101819",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-09-10T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-08T16:42:16Z",
+   "caller": {
+    "patient_ref": "10532"
+   },
+   "booking": {
+    "ref": "APT-101822",
+    "site": "HARBOUR_RD",
+    "clinic": "COUNSEL",
+    "slot": "2025-10-06T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-08T09:42:30Z",
+   "caller": {
+    "patient_ref": "10442"
+   },
+   "booking": {
+    "ref": "APT-101821",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-09-18T12:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-09T13:58:09Z",
+   "caller": {
+    "patient_ref": "11136"
+   },
+   "booking": {
+    "ref": "APT-101833",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-03T17:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-11T09:40:18Z",
+   "caller": {
+    "patient_ref": "10942"
+   },
+   "booking": {
+    "ref": "APT-101843",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-09-17T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-11T12:02:13Z",
+   "caller": {
+    "patient_ref": "11073"
+   },
+   "booking": {
+    "ref": "APT-101849",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-09-30T14:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-09-27",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-12T14:22:17Z",
+   "caller": {
+    "patient_ref": "10544"
+   },
+   "booking": {
+    "ref": "APT-101860",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-10-17T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-12T10:04:10Z",
+   "caller": {
+    "patient_ref": "10137"
+   },
+   "booking": {
+    "ref": "APT-101851",
+    "site": "WESTGATE",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-28T08:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-09-13T11:55:50Z",
+   "caller": {
+    "patient_ref": "10635"
+   },
+   "booking": {
+    "ref": "APT-101861",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-09-25T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-17T09:50:23Z",
+   "caller": {
+    "patient_ref": "10850"
+   },
+   "booking": {
+    "ref": "APT-101890",
+    "site": "STONEBRIDGE",
+    "clinic": "DIABETES",
+    "slot": "2025-10-06T14:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-09-29",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-20T16:52:10Z",
+   "caller": {
+    "patient_ref": "10986"
+   },
+   "booking": {
+    "ref": "APT-101904",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-13T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-20T15:07:50Z",
+   "caller": {
+    "patient_ref": "10359"
+   },
+   "booking": {
+    "ref": "APT-101903",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-09-26T15:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-23T15:44:09Z",
+   "caller": {
+    "patient_ref": "11292"
+   },
+   "booking": {
+    "ref": "APT-101924",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-15T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-26T11:23:09Z",
+   "caller": {
+    "patient_ref": "10072"
+   },
+   "booking": {
+    "ref": "APT-101937",
+    "site": "WESTGATE",
+    "clinic": "COUNSEL",
+    "slot": "2025-10-13T10:00:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-09-27T13:07:58Z",
+   "caller": {
+    "patient_ref": "10591"
+   },
+   "booking": {
+    "ref": "APT-101941",
+    "site": "STONEBRIDGE",
+    "clinic": "GP",
+    "slot": "2025-09-29T11:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-09-28T11:32:12Z",
+   "caller": {
+    "patient_ref": "10938"
+   },
+   "booking": {
+    "ref": "APT-101954",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-10-22T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-01T14:17:33Z",
+   "caller": {
+    "patient_ref": "10073"
+   },
+   "booking": {
+    "ref": "APT-101972",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-10-03T12:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-02T13:39:28Z",
+   "caller": {
+    "patient_ref": "10429"
+   },
+   "booking": {
+    "ref": "APT-101975",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-10-23T11:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-03T11:22:58Z",
+   "caller": {
+    "patient_ref": "10079"
+   },
+   "booking": {
+    "ref": "APT-101981",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-22T15:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-04T11:00:11Z",
+   "caller": {
+    "patient_ref": "11062"
+   },
+   "booking": {
+    "ref": "APT-101986",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-10-15T16:30:00",
+    "sms_reminder": false,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-05T12:22:58Z",
+   "caller": {
+    "patient_ref": "11021"
+   },
+   "booking": {
+    "ref": "APT-101996",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-10-28T16:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-06T14:51:30Z",
+   "caller": {
+    "patient_ref": "10208"
+   },
+   "booking": {
+    "ref": "APT-102003",
+    "site": "EASTFIELD",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-21T09:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-10-11T15:00:19Z",
+   "caller": {
+    "patient_ref": "11292"
+   },
+   "booking": {
+    "ref": "APT-102038",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-10-30T15:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-16T15:44:55Z",
+   "caller": {
+    "patient_ref": "11023"
+   },
+   "booking": {
+    "ref": "APT-102073",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-11-06T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-16T10:27:37Z",
+   "caller": {
+    "patient_ref": "10893"
+   },
+   "booking": {
+    "ref": "APT-102081",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-11-11T16:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-16T15:27:19Z",
+   "caller": {
+    "patient_ref": "10582"
+   },
+   "booking": {
+    "ref": "APT-102078",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-11-24T08:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-11-24",
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-10-18T09:02:24Z",
+   "caller": {
+    "patient_ref": "10098"
+   },
+   "booking": {
+    "ref": "APT-102096",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-10-21T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-18T10:53:32Z",
+   "caller": {
+    "patient_ref": "11188"
+   },
+   "booking": {
+    "ref": "APT-102095",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-10-30T09:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-10-29",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-18T12:05:28Z",
+   "caller": {
+    "patient_ref": "11109"
+   },
+   "booking": {
+    "ref": "APT-102093",
+    "site": "STONEBRIDGE",
+    "clinic": "BLOODS",
+    "slot": "2025-10-22T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-19T10:16:37Z",
+   "caller": {
+    "patient_ref": "10111"
+   },
+   "booking": {
+    "ref": "APT-102100",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-10-31T08:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-10-29",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-20T11:10:16Z",
+   "caller": {
+    "patient_ref": "10468"
+   },
+   "booking": {
+    "ref": "APT-102103",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-10-30T09:00:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-10-23",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-23T13:18:37Z",
+   "caller": {
+    "patient_ref": "10797"
+   },
+   "booking": {
+    "ref": "APT-102123",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-10-28T08:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-23T12:10:02Z",
+   "caller": {
+    "patient_ref": "11087"
+   },
+   "booking": {
+    "ref": "APT-102131",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-10-30T14:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-23T15:03:22Z",
+   "caller": {
+    "patient_ref": "10028"
+   },
+   "booking": {
+    "ref": "APT-102129",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-11-28T13:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-10-25T09:20:24Z",
+   "caller": {
+    "patient_ref": "10243"
+   },
+   "booking": {
+    "ref": "APT-102144",
+    "site": "EASTFIELD",
+    "clinic": "DIABETES",
+    "slot": "2025-11-12T14:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-10-25T13:58:14Z",
+   "caller": {
+    "patient_ref": "10670"
+   },
+   "booking": {
+    "ref": "APT-102142",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-11-03T08:30:00",
+    "sms_reminder": true,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-10-31",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-02T11:34:25Z",
+   "caller": {
+    "patient_ref": "10856"
+   },
+   "booking": {
+    "ref": "APT-102197",
+    "site": "ASHBY",
+    "clinic": "DERM",
+    "slot": "2025-12-03T09:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-03T16:44:54Z",
+   "caller": {
+    "patient_ref": "10628"
+   },
+   "booking": {
+    "ref": "APT-102202",
+    "site": "MILLBROOK",
+    "clinic": "DIABETES",
+    "slot": "2025-11-19T08:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-09T14:12:19Z",
+   "caller": {
+    "patient_ref": "10403"
+   },
+   "booking": {
+    "ref": "APT-102234",
+    "site": "HARBOUR_RD",
+    "clinic": "DIABETES",
+    "slot": "2025-12-10T14:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-10T15:33:34Z",
+   "caller": {
+    "patient_ref": "11200"
+   },
+   "booking": {
+    "ref": "APT-102241",
+    "site": "ASHBY",
+    "clinic": "GP",
+    "slot": "2025-11-14T16:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-12T09:04:15Z",
+   "caller": {
+    "patient_ref": "10687"
+   },
+   "booking": {
+    "ref": "APT-102254",
+    "site": "HARBOUR_RD",
+    "clinic": "DERM",
+    "slot": "2025-12-04T09:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-12T13:20:37Z",
+   "caller": {
+    "patient_ref": "11240"
+   },
+   "booking": {
+    "ref": "APT-102253",
+    "site": "EASTFIELD",
+    "clinic": "GP",
+    "slot": "2025-11-21T09:00:00",
+    "sms_reminder": true,
+    "outcome": "DID_NOT_ATTEND",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-13T15:38:14Z",
+   "caller": {
+    "patient_ref": "10198"
+   },
+   "booking": {
+    "ref": "APT-102262",
+    "site": "MILLBROOK",
+    "clinic": "BLOODS",
+    "slot": "2025-11-17T14:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-14T10:51:09Z",
+   "caller": {
+    "patient_ref": "10642"
+   },
+   "booking": {
+    "ref": "APT-102271",
+    "site": "STONEBRIDGE",
+    "clinic": "PHYSIO",
+    "slot": "2025-11-25T17:30:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-15T09:33:43Z",
+   "caller": {
+    "patient_ref": "10343"
+   },
+   "booking": {
+    "ref": "APT-102282",
+    "site": "HARBOUR_RD",
+    "clinic": "PHYSIO",
+    "slot": "2025-11-28T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-18T09:23:12Z",
+   "caller": {
+    "patient_ref": "10245"
+   },
+   "booking": {
+    "ref": "APT-102301",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-12-12T11:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-21T09:23:31Z",
+   "caller": {
+    "patient_ref": "10315"
+   },
+   "booking": {
+    "ref": "APT-102313",
+    "site": "WESTGATE",
+    "clinic": "DIABETES",
+    "slot": "2025-12-11T15:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-23T15:25:36Z",
+   "caller": {
+    "patient_ref": "10901"
+   },
+   "booking": {
+    "ref": "APT-102327",
+    "site": "MILLBROOK",
+    "clinic": "PHYSIO",
+    "slot": "2025-12-16T15:30:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-12-15",
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-24T12:40:46Z",
+   "caller": {
+    "patient_ref": "10639"
+   },
+   "booking": {
+    "ref": "APT-102333",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-12-03T10:30:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-26T13:44:40Z",
+   "caller": {
+    "patient_ref": "11119"
+   },
+   "booking": {
+    "ref": "APT-102342",
+    "site": "HARBOUR_RD",
+    "clinic": "BLOODS",
+    "slot": "2025-12-02T09:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-28T09:09:39Z",
+   "caller": {
+    "patient_ref": "10941"
+   },
+   "booking": {
+    "ref": "APT-102348",
+    "site": "WESTGATE",
+    "clinic": "BLOODS",
+    "slot": "2025-12-01T13:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-11-29T11:52:14Z",
+   "caller": {
+    "patient_ref": "10851"
+   },
+   "booking": {
+    "ref": "APT-102353",
+    "site": "MILLBROOK",
+    "clinic": "GP",
+    "slot": "2025-12-10T11:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-12-01T15:48:36Z",
+   "caller": {
+    "patient_ref": "10636"
+   },
+   "booking": {
+    "ref": "APT-102360",
+    "site": "ASHBY",
+    "clinic": "PHYSIO",
+    "slot": "2025-12-18T14:00:00",
+    "sms_reminder": false,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "SENT"
+   }
+  },
+  {
+   "logged_at": "2025-12-03T09:09:09Z",
+   "caller": {
+    "patient_ref": "10959"
+   },
+   "booking": {
+    "ref": "APT-102369",
+    "site": "WESTGATE",
+    "clinic": "GP",
+    "slot": "2025-12-12T15:00:00",
+    "sms_reminder": true,
+    "outcome": "ATTENDED",
+    "cancelled_on": null,
+    "letter": "NONE"
+   }
+  },
+  {
+   "logged_at": "2025-12-04T14:19:21Z",
+   "caller": {
+    "patient_ref": "10526"
+   },
+   "booking": {
+    "ref": "APT-102373",
+    "site": "HARBOUR_RD",
+    "clinic": "GP",
+    "slot": "2025-12-12T15:00:00",
+    "sms_reminder": false,
+    "outcome": "CANCELLED",
+    "cancelled_on": "2025-12-12",
+    "letter": "SENT"
+   }
+  }
+ ]
+}
