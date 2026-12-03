@@ -36,10 +36,10 @@ IMBALANCE = ROOT / "outputs" / "clinic" / "imbalance.json"
 OUT = ROOT / "outputs" / "clinic"
 
 # The columns to slice by. A number such as age is cut into bands first, by add_age_band.
-SLICES = []  # TODO, the columns to slice by, as many as you can defend
+SLICES = ["age_band", "sex", "site", "clinic", "booking_channel", "reminder_sms"]  # TODO, the columns to slice by, as many as you can defend
 
 # The fewest no-shows that a slice needs before its recall is worth reading.
-MIN_NO_SHOWS = None  # TODO, the fewest no-shows that a slice needs, as a number that is at least 10
+MIN_NO_SHOWS = 20  # TODO, the fewest no-shows that a slice needs, as a number that is at least 10
 
 
 def add_age_band(df):
@@ -53,8 +53,8 @@ def slice_row(name, value, y, flagged):
     """The row of the table for one slice. y and flagged are 0 and 1 for that slice's appointments."""
     n, bad, f = len(y), int(y.sum()), int(flagged.sum())
     tp = int((y * flagged).sum())
-    recall = None  # TODO, the share of this slice's no-shows that the model flags
-    precision = None  # TODO, the share of this slice's flagged appointments that are no-shows
+    recall = tp / bad if bad else float("nan")  # TODO, the share of this slice's no-shows that the model flags
+    precision = tp / f if f else float("nan")  # TODO, the share of this slice's flagged appointments that are no-shows
     if recall is None or precision is None:
         sys.exit("Fill in the two TODO lines in slice_row() first.")
     return {"slice": name, "value": value, "appointments": n, "no_shows": bad,
