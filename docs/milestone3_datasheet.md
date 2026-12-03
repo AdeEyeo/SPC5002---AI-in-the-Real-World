@@ -38,11 +38,29 @@ One column exists only after the outcome. `letter_sent` is written by the front 
 
 ## 3. Who the rows are about and how easily they can be found
 
-<!-- Whether the table is personal data and which columns make it so. A small
-     table of the sets of columns from Stage 9, with what each lets somebody do.
-     What hashing the patient id protects, with the result of reversing the
-     sample. What you would remove, coarsen or replace before an outsider has
-     the table, and how long the clinic should keep it. -->
+Every row is about a patient. The table holds no names, but it is still personal data, and in the clinic's case it is health data: the kind of appointment (Counselling, Diabetes review, Dermatology) and whether the patient missed it both say something about the person's health and behaviour. `patient_id` links all of a patient's appointments together. `age`, `sex` and `distance_km` describe the person, and `site`, `appt_date` and `appt_hour` say where they were and when.
+
+I counted how many appointments can be singled out by columns that each look harmless on their own (`uniqueness.json`):
+
+| Columns somebody knows | Alone in the table | In a group of fewer than 5 | Who could know this |
+|---|---|---|---|
+| age, sex | 0.6% | 5.2% | a neighbour or colleague |
+| age, sex, site | 10.2% | 55.8% | ... who also knows which site they use |
+| age, sex, site, clinic | 53.0% | 96.5% | ... and what kind of care they go for |
+| site, date, hour | 83.5% | 100% | anyone who saw them in the waiting room |
+
+Age and sex alone hide almost everyone. Add the site, and more than half the appointments sit in a group small enough to guess from. Add the clinic, and 1,273 appointments are the only one with their values, and reading that row also reveals the kind of care. Someone who saw a patient at a site on a given morning finds that exact appointment in 83.5% of cases, and whether the patient missed it. These counts are per appointment. A patient's own appointments share their age, sex and site, so counted per patient, people are easier to find, not harder.
+
+Hashing the patient id does not hide it. The dictionary says an id is five digits from 10001 to 11300, so anyone holding a hash can try all 1,300 possible ids. That reversed all 200 hashed ids in a sample. A hash is only as private as the range of values it was made from.
+
+Before the table goes to anybody outside the clinic, I would:
+- Remove `patient_id`, or replace it with a random id, or a keyed hash whose key the data protection lead holds.
+- Cut age into the bands of part 4.
+- Round `distance_km` to whole kilometres.
+- Replace `appt_date` with the month and `appt_hour` with morning or afternoon.
+- Then run the uniqueness count again, and share the table only if no appointment is alone on any of these sets.
+
+How long the clinic keeps the table is for the data protection lead to decide. I would keep the row-level table only while the no-show model is being built and checked, and share only aggregates such as the slice table after that.
 
 ## 4. How well a model works on it, and for whom
 
