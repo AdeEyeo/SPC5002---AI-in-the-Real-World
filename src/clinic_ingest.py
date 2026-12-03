@@ -111,13 +111,15 @@ def read_register():
 # ---------------------------------------------------------------- the join
 
 # Which register row you keep for a patient, in words, for the report.
-KEPT = ""  # TODO, in words, which register row you keep for a patient and why
+KEPT = "For each of the patients with two register rows I keep the lower row, because in every pair it is the same age or one year older and has a new distance, so it reads as the later registration."  # TODO, in words, which register row you keep for a patient and why
 
 
 def join(appointments, register):
     """Attach age, sex and distance_km to every appointment."""
-    one_each = register  # TODO, one row for each patient, and a comment that says which row you keep and why
-    return appointments.merge(one_each, on="patient_id", how="left")  # TODO, ask the merge to refuse a join that adds rows
+    # Keep the last (lower) row for a patient with two: in all 30 pairs it is the same age or one year older, so it is the later registration. Dropping both, as in Week 2, would leave 67 appointments without a distance.
+    one_each = expect(register.drop_duplicates("patient_id", keep="last"), register["patient_id"].nunique(),
+                      "register, one row for each patient")  # TODO, one row for each patient, and a comment that says which row you keep and why
+    return appointments.merge(one_each, on="patient_id", how="left", validate="many_to_one")  # TODO, ask the merge to refuse a join that adds rows
 
 
 def compare_with_week1(appointments, register):
@@ -136,8 +138,8 @@ def main():
         raise ValueError("appointment_id is not unique across the two sources")
 
     register = read_register()
-    to_ask = None  # TODO, the patient ids that the report lists for the registration team
-    expected = None  # TODO, how many rows the joined table must have, from the sources and not from the join
+    to_ask = register.loc[register["patient_id"].duplicated(), "patient_id"]  # TODO, the patient ids that the report lists for the registration team
+    expected = len(appointments)  # TODO, how many rows the joined table must have, from the sources and not from the join
     if to_ask is None or expected is None:
         sys.exit("Fill in the TODO lines in main() first.")
     if not KEPT.strip():
