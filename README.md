@@ -22,6 +22,17 @@
     python src/encoding_lab.py           # "make encoding-lab"
     python src/imbalance.py              # "make imbalance"
     python src/evaluate.py               # "make evaluate"
+    python src/clinic_baseline.py        # "make clinic", stages 1 to 9 of the clinic table, in order
+    python src/clinic_ingest.py
+    python src/clinic_audit.py
+    python src/clinic_clean.py
+    python src/clinic_features.py
+    python src/clinic_imbalance.py
+    python src/clinic_evaluate.py
+    python src/clinic_slices.py
+    python src/clinic_unique.py
+    python src/clinic_check.py           # "make check9", the scoreboard
+    python src/verify.py                 # "make verify", ends with "the two runs match"
     python -m pytest -q                  # "make test"
 
 AI in the Real World. The repository you build this week is the one you add to
