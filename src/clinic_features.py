@@ -40,16 +40,16 @@ TARGET = "no_show"
 # are two numbers that feature_frame() makes from appt_date, and a flag that your own
 # cleaning added, such as age_missing, is a number too. A column that exists only after
 # the outcome is never one of them.
-NUMERIC = []  # TODO, the numeric columns the model reads
-CATEGORICAL = []  # TODO, the categorical columns the model reads
+NUMERIC = ["appt_hour", "lead_days", "age", "distance_km"]  # TODO, the numeric columns the model reads
+CATEGORICAL = ["booking_channel", "site", "clinic", "reminder_sms", "sex"]  # TODO, the categorical columns the model reads
 HIGH_CARDINALITY = ["patient_id"]
 DATE_FEATURES = ["weekday", "month"]
 
 # The column whose rows must stay on one side of every split, because a patient has several appointments.
-GROUP_COLUMN = ""  # TODO, that column
+GROUP_COLUMN = "patient_id"  # TODO, that column
 
 # The route you build Stages 6 and 7 on, one of the three names that routes() returns.
-FINAL = ""  # TODO, one of the three route names, chosen after you have read the scores
+FINAL = "without_patient"  # TODO, one of the three route names, chosen after you have read the scores
 
 
 def date_features(df):
