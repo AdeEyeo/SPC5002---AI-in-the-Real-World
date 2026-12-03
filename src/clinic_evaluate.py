@@ -59,7 +59,7 @@ def folds(y, groups):
     """The 25 folds every candidate meets, 5 folds shuffled 5 times, no patient on both sides."""
     out = []
     for seed in SEEDS:
-        cv = StratifiedGroupKFold(5, shuffle=True, random_state=0)  # FIX, shuffle with seed
+        cv = StratifiedGroupKFold(5, shuffle=True, random_state=seed)  # FIX, shuffle with seed
         for k, (train, test) in enumerate(cv.split(np.zeros(len(y)), y, groups)):
             out.append((seed, k, train, test))
     return out
@@ -71,7 +71,7 @@ def fold_rows(appointments, X, y, groups):
     models = candidates()
     rows = []
     for seed, k, train, test in folds(y, groups):
-        floor = None  # TODO, the share of no-shows in this test fold
+        floor = y[test].mean()  # TODO, the share of no-shows in this test fold
         if floor is None:
             sys.exit("Fill in the TODO line for floor in fold_rows() first.")
         scores = {"the rule": rule[test]}
@@ -103,8 +103,8 @@ def paired(rows, against="your pipeline"):
         if name == against:
             continue
         a, b = wide[name].to_numpy(), wide[against].to_numpy()   # 25 scores each
-        diffs = None  # TODO, fold by fold, this candidate minus your pipeline
-        wins = None  # TODO, in how many folds this candidate is higher
+        diffs = a - b  # TODO, fold by fold, this candidate minus your pipeline
+        wins = int((diffs > 0).sum())  # TODO, in how many folds this candidate is higher
         if diffs is None or wins is None:
             sys.exit("Fill in the two TODO lines in paired() first.")
         if np.ndim(wins) != 0:
