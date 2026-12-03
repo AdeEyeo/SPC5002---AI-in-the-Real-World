@@ -36,7 +36,7 @@ CV_SEED = 0        # the folds
 SPLIT_SEED = 7     # the holdout
 
 # A column goes here, with its reason, when the clinic would not know it at the moment of booking.
-DROPPED = {}  # TODO, one line for every column that fails the Week 1 question, "column": "reason"
+DROPPED = {"letter_sent": "The front desk sends the letter only once the status of the appointment is known, which is after the outcome."}  # TODO, one line for every column that fails the Week 1 question, "column": "reason"
 
 
 def columns(df, dropped=None):
