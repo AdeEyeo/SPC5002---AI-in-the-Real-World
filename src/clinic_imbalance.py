@@ -32,17 +32,17 @@ CLEAN = ROOT / "outputs" / "clinic" / "clinic_clean.csv"
 OUT = ROOT / "outputs" / "clinic"
 
 # Your one-line rule in words, for the note. Stage 7 imports it, so it is written once, here.
-RULE = ""  # TODO, your one-line rule in words
+RULE = "flag every Counselling or Dermatology appointment"  # TODO, your one-line rule in words
 
 
 def rule_flags(appointments):
     """Your one-line rule as 0 and 1, with 1 for a flagged appointment."""
-    return None  # TODO, your rule as 0 and 1, the one RULE describes
+    return appointments["clinic"].isin(["Counselling", "Dermatology"]).astype(int).to_numpy()  # TODO, your rule as 0 and 1, the one RULE describes
 
 
 def baselines(appointments):
     """Two predictions that need no model, as columns of 0 and 1."""
-    majority = None  # TODO, a 0 for every appointment
+    majority = np.zeros(len(appointments), dtype=int)  # TODO, a 0 for every appointment
     rule = rule_flags(appointments)
     return majority, rule
 
@@ -52,7 +52,7 @@ def oof_proba(model, X, y, groups):
     runs = []
     for seed in range(5):
         cv = StratifiedGroupKFold(5, shuffle=True, random_state=seed)
-        p = None  # TODO, as in Week 6, cross_val_predict with method="predict_proba", column 1, and the groups
+        p = cross_val_predict(model, X, y, cv=cv, groups=groups, method="predict_proba")[:, 1]  # TODO, as in Week 6, cross_val_predict with method="predict_proba", column 1, and the groups
         if p is None:
             sys.exit("Fill in the TODO line in oof_proba() first.")
         runs.append(p)
@@ -62,7 +62,7 @@ def oof_proba(model, X, y, groups):
 def matching_threshold(proba, y, target):
     """The highest threshold at which proba finds at least target of the no-shows."""
     for t in np.arange(0.5, 0, -0.001):
-        pred = None  # TODO, True where proba is at least t
+        pred = proba >= t  # TODO, True where proba is at least t
         if pred is None:
             sys.exit("Fill in the TODO line in matching_threshold() first.")
         if recall_score(y, pred) >= target:
