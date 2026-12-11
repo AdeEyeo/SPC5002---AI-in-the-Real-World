@@ -100,7 +100,7 @@ def calibrated(p, y, seed=1):
 def expected_benefit(p, order_value, effect=ASSUMED_EFFECT):
     """What acting on an order is worth on average, in pounds, which is the probability of a return times the share
     that the fit check stops times the cost of the return, less the cost of the fit check."""
-    benefit = None   # TODO, p * effect * cost_of_return(order_value) - ACTION_COST
+    benefit = p * effect * cost_of_return(order_value) - ACTION_COST   # TODO, p * effect * cost_of_return(order_value) - ACTION_COST
     if benefit is None:
         sys.exit("Fill in the TODO line of expected_benefit() first.")
     return benefit
@@ -108,7 +108,7 @@ def expected_benefit(p, order_value, effect=ASSUMED_EFFECT):
 
 def choose(benefit, k):
     """The positions of the orders to act on, best first, at most k of them and none whose benefit is below zero."""
-    ranked = None   # TODO, the positions of the orders from the highest benefit to the lowest, with np.argsort
+    ranked = np.argsort(-benefit, kind="stable")   # TODO, the positions of the orders from the highest benefit to the lowest, with np.argsort
     if ranked is None:
         sys.exit("Fill in the TODO line of choose() first.")
     top = ranked[:k]
@@ -117,7 +117,7 @@ def choose(benefit, k):
 
 def realised_value(y, order_value, effect=ASSUMED_EFFECT):
     """What acting on each order would really have been worth, given what happened to it, in pounds."""
-    real = None   # TODO, y * effect * cost_of_return(order_value) - ACTION_COST
+    real = y * effect * cost_of_return(order_value) - ACTION_COST   # TODO, y * effect * cost_of_return(order_value) - ACTION_COST
     if real is None:
         sys.exit("Fill in the TODO line of realised_value() first.")
     return real
