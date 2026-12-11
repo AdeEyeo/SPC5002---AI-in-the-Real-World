@@ -172,7 +172,7 @@ def balance_by_week(pilot):
 
 def randomised_weeks(balance):
     """The weeks in which the two arms look alike on every column, which means a difference below 0.2 pooled sds."""
-    weeks = None   # TODO, the weeks whose largest absolute difference in the balance table is below 0.2
+    weeks = balance.index[balance.abs().max(axis=1) < 0.2]   # TODO, the weeks whose largest absolute difference in the balance table is below 0.2
     if weeks is None:
         sys.exit("Fill in the TODO line of randomised_weeks() first.")
     return [int(w) for w in weeks]
@@ -182,8 +182,8 @@ def return_rates(pilot, weeks):
     """The share of orders returned in the treated arm and in the control arm, in the weeks given."""
     use = pilot[pilot["week"].isin(weeks)]
     treated, control = use[use["arm"] == "treated"], use[use["arm"] == "control"]
-    rate_t = None   # TODO, the share returned among the treated orders
-    rate_c = None   # TODO, the share returned among the control orders
+    rate_t = treated["returned"].mean()   # TODO, the share returned among the treated orders
+    rate_c = control["returned"].mean()   # TODO, the share returned among the control orders
     if rate_t is None or rate_c is None:
         sys.exit("Fill in the two TODO lines of return_rates() first.")
     return float(rate_t), float(rate_c)
