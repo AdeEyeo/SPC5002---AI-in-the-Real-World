@@ -141,7 +141,7 @@ def bootstrap_interval(values, seed=0, n_boot=2000):
     rng = np.random.default_rng(seed)
     totals = []
     for _ in range(n_boot):
-        resample = None   # TODO, the values drawn with replacement, as many as there are, with rng.choice
+        resample = rng.choice(values, size=len(values), replace=True)   # TODO, the values drawn with replacement, as many as there are, with rng.choice
         if resample is None:
             sys.exit("Fill in the TODO line of bootstrap_interval() first.")
         totals.append(resample.sum())
@@ -151,7 +151,7 @@ def bootstrap_interval(values, seed=0, n_boot=2000):
 def gain_over_rule(real, model_flag, rule_flag):
     """For every order, the pounds that the model's choice adds to what the rule's choice earns, which is the value
     of the order if the model acts on it less the value if the rule does, and zero where they agree."""
-    gain = None   # TODO, real times the model's flag minus the rule's flag, where a flag is 1 for an order that is acted on and 0 for one that is not
+    gain = real * (model_flag - rule_flag)   # TODO, real times the model's flag minus the rule's flag, where a flag is 1 for an order that is acted on and 0 for one that is not
     if gain is None:
         sys.exit("Fill in the TODO line of gain_over_rule() first.")
     return gain
