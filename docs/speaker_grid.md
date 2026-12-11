@@ -165,7 +165,8 @@ Yes, I lean towards seeing myself in this field, either designing tools that hel
 
 ## Week 12
 
-Speaker and organisation
+Speaker: Marlin
+Organisation: Starling Bank - machine learning engineer at starling
 
 1. What is your field?
 2. How do you use machine learning?
@@ -174,3 +175,55 @@ Speaker and organisation
 5. How do you check your results, and change what you do?
 6. Who do you have to explain all this to?
 7. Could I see myself doing this work, and why?
+
+### Notes
+**Spending intelligence**
+you can ask it how much did i spend on amazon
+
+**Scam intelligence**
+customers share info on the thing they're about to purchase and the company can help diagnose for scam
+
+**Starling assistance**
+help you manage finance
+
+**Starling assistance** - launched in march 2026
+agentic UI, chatbot, ...etc
+22% return-rate usage, which is quite high in agentic AI.
+
+**Different application in AI**
+Context -> model -> predicted next tokens
+context:
+- system prompt
+- prior prompts
+- user query
+
+*tools design for computerless agent* - avoid haveing atomic tools, merge into bigger/chunkier tools where possible so there's less chaining, hence harder to make mistakes.
+*tool confirmations* - hold the tool execution/call untill a confirmation is given by the user. the hold is done by having the tool engine respond with a {"status" : "awaiting confirmation"} to the agent's request to call a function.
+*Client UI, tools version, why moved from MCP to native tools* - enables your AI agents to connect to some external services. the MCP server store the tools which can be accessed by any agents (GPT, Claude, GROK, ...etc), it has a restriction that nothing beyond its scope can be done. to have more potential, build native tools. examples of MCP weaknesses: no concept of tool confirmations; no tool versions - compatibility issue with older systems; generic errors.
+
+**Thinking**
+insert a thinking tag in the assistant tag. anything in between the thinking tags will be hidden form the user, so that the model can prompt itself to help to get the answer. a model doesn't necessarily need to meet its limit set for its thinking, it can halt once it's reached the target.
+AI subscriptions promise faster thinking time. faster thinking is achieved by using better hardware (e.g., GPU), assigning a higher priority level to that prompt/account.
+
+**Effort**
+set a limit on tokens, once reached, force insert the 'end of thinking' token so it'll stop thinking. you can also remove the 'you can think' from the system prompt if the user is using a model of a smaller effort.
+
+**How can a next-token predictor call a function?**
+user -> agent runner -> model -> tools -> environment
+when the model queries the agent runner to call a tool, the query will not be seen by the user.
+
+**How can the model know what tools there are?**
+*Tool Schema* - a JSON that stores descriptive information about a tool
+in the system prompt, say "You can call these tools:" then insert a tools tag and list the available tools in this section. after the 'end of tool' tag, still in the system prompt, tell it how to call a tool: "To call a tool, reply with <tool_call> {"name" : <tool-name>, ...} </tool_call>"
+APIs are used behind tools.
+
+**Skills**
+just like cache, the model will first check if there's a relevant skill before anything else when reponding.
+
+**Constrained decoding**
+to make sure the model follows and responds in the right format, you mask the illegal options to narrow down the options so the model can only pick a valid response. constrained decoding only ensures that the model responds in the right format or chooses a valid response but doesn't gaurantee the right answer.
+
+**Importance of computing power**
+you use to have 1 CPU for every 8 GPUs but it's coming down to a 1:1 ratio. having a computer behind every AI session will resolve the its limitation on being restricted to completing tasks in the context window.
+
+**WebViews**

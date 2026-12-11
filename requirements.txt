@@ -1,6 +1,6 @@
-# The packages below need Python 3.11 or newer and are pinned exactly with ==,
-# because a version range is a promise that you cannot keep, which Week 10
-# explains in detail.
+# The seven packages of the module, each pinned to one version, for Python 3.11 or newer.
+# If you have the environment of the earlier weeks you have them all, and if you have not,
+# pip install -r requirements.txt installs them.
 pandas==3.0.2
 numpy==2.4.4
 scikit-learn==1.8.0
