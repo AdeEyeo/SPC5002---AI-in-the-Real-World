@@ -60,8 +60,8 @@ def reliability_table(y, p, bins=10):
     groups = np.array_split(np.argsort(p, kind="stable"), bins)
     rows = []
     for g in groups:
-        mean_p = None   # TODO, the mean of p over the orders in g
-        rate = None   # TODO, the share of returned orders among the orders in g, the mean of y over g
+        mean_p = p[g].mean()   # TODO, the mean of p over the orders in g
+        rate = y[g].mean()   # TODO, the share of returned orders among the orders in g, the mean of y over g
         if mean_p is None or rate is None:
             sys.exit("Fill in the two TODO lines of reliability_table() first.")
         rows.append({"n": len(g), "mean_p": float(mean_p), "rate": float(rate)})
@@ -81,7 +81,7 @@ def logit(p):
 def calibrate(p_fit, y_fit, p_new):
     """Platt scaling, which fits a logistic regression of the answer on the logit of the score and uses it to map
     new scores to probabilities that match what happened in the data it was fitted on."""
-    model = None   # TODO, a LogisticRegression(C=1e6) fitted on logit(p_fit).reshape(-1, 1) and y_fit
+    model = LogisticRegression(C=1e6).fit(logit(p_fit).reshape(-1, 1), y_fit)   # TODO, a LogisticRegression(C=1e6) fitted on logit(p_fit).reshape(-1, 1) and y_fit
     if model is None:
         sys.exit("Fill in the TODO line of calibrate() first.")
     return model.predict_proba(logit(p_new).reshape(-1, 1))[:, 1]
