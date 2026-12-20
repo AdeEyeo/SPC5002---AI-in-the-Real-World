@@ -165,65 +165,45 @@ Yes, I lean towards seeing myself in this field, either designing tools that hel
 
 ## Week 12
 
-Speaker: Marlin
-Organisation: Starling Bank - machine learning engineer at starling
+Speaker: Marlin Ranasinghe - Machine Learning Engineer, part of the founding team that built the Starling Assistant
+Organisation: Starling Bank
 
 1. What is your field?
+
+Machine learning engineering, agentic AI, foundational AI, model inference, AI infrastructure, digital banking
+
 2. How do you use machine learning?
+
+Spending Intelligence (answers spending questions with graphs), Scam Intelligence (flags warning signs in marketplace listings), Starling Assistant (an LLM agent that carries out banking tasks, e.g. creating savings spaces and moving money), fraud detection
+
+Uses off-the-shelf models such as Gemini for general tasks, and its own post-trained models for specialised ones, e.g. picking out the merchant category from a question.
+
 3. What data do you use, and how do you clean it?
+
+Customer messages, transactions, merchant categories, time periods, account and card details, balances, savings spaces, marketplace listings shared by customers
+
+Data cleaning was not covered. The closest step was turning a customer's question into structured fields (merchant category and time period) to find the right transactions. Contracts stop third-party model providers from training on Starling's data.
+
 4. What does your pipeline look like?
+
+Customer request -> Agent runner -> Model (system prompt + chat history + available tools) -> Tool call -> Customer confirms in the app (for actions such as transfers) -> Tool engine -> Banking environment -> Result back to the model -> Reply to customer
+
+The loop repeats if the model needs more than one tool.
+
 5. How do you check your results, and change what you do?
+
+Constrained decoding makes sure tool calls have a valid format, but cannot tell if the right tool or values were chosen. Customers therefore confirm actions such as transfers before they run. Idempotency keys stop the same transaction happening twice.
+
+Usage is tracked: 280k+ sessions, 720k+ tool calls and 22% week-on-week returning customers.
+
+Turning every API directly into a tool caused the agent to make mistakes, so they switched to fewer, broader tools based on "agent stories". This means less chaining between tools and fewer chances to go wrong. They also moved from MCP to their own native tools to support hidden parameters, confirmations, tool versions and controlled errors.
+
+He also described trace-driven development, which other companies use but Starling does not: Production agent -> Trace capture -> Judge -> Eval generator -> Optimiser -> Pull request -> Human review
+
 6. Who do you have to explain all this to?
+
+Starling customers (clear confirmation screens before an action), the MCP Apps working group (raised the problem of showing UI on mobile), colleagues (internal demo), university students
+
 7. Could I see myself doing this work, and why?
 
-### Notes
-**Spending intelligence**
-you can ask it how much did i spend on amazon
-
-**Scam intelligence**
-customers share info on the thing they're about to purchase and the company can help diagnose for scam
-
-**Starling assistance**
-help you manage finance
-
-**Starling assistance** - launched in march 2026
-agentic UI, chatbot, ...etc
-22% return-rate usage, which is quite high in agentic AI.
-
-**Different application in AI**
-Context -> model -> predicted next tokens
-context:
-- system prompt
-- prior prompts
-- user query
-
-*tools design for computerless agent* - avoid haveing atomic tools, merge into bigger/chunkier tools where possible so there's less chaining, hence harder to make mistakes.
-*tool confirmations* - hold the tool execution/call untill a confirmation is given by the user. the hold is done by having the tool engine respond with a {"status" : "awaiting confirmation"} to the agent's request to call a function.
-*Client UI, tools version, why moved from MCP to native tools* - enables your AI agents to connect to some external services. the MCP server store the tools which can be accessed by any agents (GPT, Claude, GROK, ...etc), it has a restriction that nothing beyond its scope can be done. to have more potential, build native tools. examples of MCP weaknesses: no concept of tool confirmations; no tool versions - compatibility issue with older systems; generic errors.
-
-**Thinking**
-insert a thinking tag in the assistant tag. anything in between the thinking tags will be hidden form the user, so that the model can prompt itself to help to get the answer. a model doesn't necessarily need to meet its limit set for its thinking, it can halt once it's reached the target.
-AI subscriptions promise faster thinking time. faster thinking is achieved by using better hardware (e.g., GPU), assigning a higher priority level to that prompt/account.
-
-**Effort**
-set a limit on tokens, once reached, force insert the 'end of thinking' token so it'll stop thinking. you can also remove the 'you can think' from the system prompt if the user is using a model of a smaller effort.
-
-**How can a next-token predictor call a function?**
-user -> agent runner -> model -> tools -> environment
-when the model queries the agent runner to call a tool, the query will not be seen by the user.
-
-**How can the model know what tools there are?**
-*Tool Schema* - a JSON that stores descriptive information about a tool
-in the system prompt, say "You can call these tools:" then insert a tools tag and list the available tools in this section. after the 'end of tool' tag, still in the system prompt, tell it how to call a tool: "To call a tool, reply with <tool_call> {"name" : <tool-name>, ...} </tool_call>"
-APIs are used behind tools.
-
-**Skills**
-just like cache, the model will first check if there's a relevant skill before anything else when reponding.
-
-**Constrained decoding**
-to make sure the model follows and responds in the right format, you mask the illegal options to narrow down the options so the model can only pick a valid response. constrained decoding only ensures that the model responds in the right format or chooses a valid response but doesn't gaurantee the right answer.
-
-**Importance of computing power**
-you use to have 1 CPU for every 8 GPUs but it's coming down to a 1:1 ratio. having a computer behind every AI session will resolve the its limitation on being restricted to completing tasks in the context window.
-
-**WebViews**
+Yes. Everything he mentioned closely matches what we learned in our other module, and the class already knew most of what he taught, so I would feel confident and comfortable taking this job. When it comes to AI, I much prefer designing solutions to cleaning data, so nothing in the talk really put me off and it kept me interested. I would be nervous about an agent making mistakes with people's real money. However, the problem is narrowed down to something very niche, so the AI can be trained to perform very well compared with a more general-purpose AI, and I'm not too worried. I don't have a strong preference about the type of workplace. What I really care about is whether there is a sufficient amount of data for the model to be effective.
