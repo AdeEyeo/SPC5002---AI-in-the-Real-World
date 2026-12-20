@@ -237,7 +237,7 @@ def lost_per_order(real, right_flag, made_flag):
     """What the fit check lost on each order because of the faults, in pounds. It is the value of the order where the
     choice that the right inputs would have made acts and the choice that was made does not, less its value where only
     the choice that was made acts, and zero where the two agree."""
-    gain = None   # TODO, real times (the right choice's flag minus the flag of the choice that was made), a flag being 1 for an order that is acted on and 0 for one that is not
+    gain = real * (right_flag - made_flag)   # TODO, real times (the right choice's flag minus the flag of the choice that was made), a flag being 1 for an order that is acted on and 0 for one that is not
     if gain is None:
         sys.exit("Fill in the TODO line of lost_per_order() first.")
     return gain
@@ -245,7 +245,7 @@ def lost_per_order(real, right_flag, made_flag):
 
 def loss_by_week(log, gain):
     """The pounds lost in each week, from the loss on each order."""
-    by_week = None   # TODO, the loss on each order, gain, added up for each week of log, with groupby
+    by_week = gain.groupby(log["week"]).sum()   # TODO, the loss on each order, gain, added up for each week of log, with groupby
     if by_week is None:
         sys.exit("Fill in the TODO line of loss_by_week() first.")
     return by_week
@@ -254,7 +254,7 @@ def loss_by_week(log, gain):
 def saved_by_checking(by_week, first_alarm_week):
     """What a weekly check would have saved, if the first alarm had been acted on at once, which is the loss of every
     week after the week of that alarm."""
-    saved = None   # TODO, the sum of by_week over the weeks that come after first_alarm_week
+    saved = by_week[by_week.index > first_alarm_week].sum()   # TODO, the sum of by_week over the weeks that come after first_alarm_week
     if saved is None:
         sys.exit("Fill in the TODO line of saved_by_checking() first.")
     return float(saved)
