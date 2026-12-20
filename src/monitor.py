@@ -117,8 +117,8 @@ def slice_checks(reference, week, column, slice_column):
     values = [v for v in sorted(reference[slice_column].unique()) if (week[slice_column] == v).sum() >= MIN_ROWS]
     if not values:
         return {}, None
-    checks = None   # TODO, a dictionary with a key for each of the values, whose entry is column_check of column for the rows of reference and of week that have that value
-    worst = None   # TODO, the key of checks with the biggest value
+    checks = {v: column_check(reference.loc[reference[slice_column] == v, column], week.loc[week[slice_column] == v, column], column) for v in values}   # TODO, a dictionary with a key for each of the values, whose entry is column_check of column for the rows of reference and of week that have that value
+    worst = max(checks, key=checks.get)   # TODO, the key of checks with the biggest value
     if checks is None or worst is None:
         sys.exit("Fill in the two TODO lines of slice_checks() first.")
     return checks, worst
