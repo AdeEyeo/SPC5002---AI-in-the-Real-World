@@ -90,11 +90,11 @@ def psi(reference_counts, week_counts):
     bin first, so that a bin that happens to be empty does not make the number jump."""
     a = np.asarray(reference_counts, dtype=float)
     b = np.asarray(week_counts, dtype=float)
-    p = None   # TODO, the share of the reference in each bin, from a, with half a value added to every bin and the total adjusted to match
-    q = None   # TODO, the same for the week, from b
+    p = (a + 0.5) / (a.sum() + 0.5 * len(a))   # TODO, the share of the reference in each bin, from a, with half a value added to every bin and the total adjusted to match
+    q = (b + 0.5) / (b.sum() + 0.5 * len(b))   # TODO, the same for the week, from b
     if p is None or q is None:
         sys.exit("Fill in the TODO lines for p and q in psi() first.")
-    value = None   # TODO, the sum over the bins of the product (q - p) * np.log(q / p)
+    value = ((q - p) * np.log(q / p)).sum()   # TODO, the sum over the bins of the product (q - p) * np.log(q / p)
     if value is None:
         sys.exit("Fill in the TODO line for value in psi() first.")
     if np.ndim(value) != 0:
