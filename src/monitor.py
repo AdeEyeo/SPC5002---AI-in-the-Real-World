@@ -135,11 +135,11 @@ def alarm_level(reference_values, column, n, rng):
     reference_array = np.asarray(reference_values)
     wobble = []
     for _ in range(REPS):
-        resample = None   # TODO, n values drawn with replacement from reference_array, with rng.choice
+        resample = rng.choice(reference_array, size=n, replace=True)   # TODO, n values drawn with replacement from reference_array, with rng.choice
         if resample is None:
             sys.exit("Fill in the TODO line of alarm_level() first.")
         wobble.append(psi(reference_counts, count(resample, column, bins)))
-    level = None   # TODO, MARGIN times the biggest value in wobble
+    level = MARGIN * max(wobble)   # TODO, MARGIN times the biggest value in wobble
     if level is None:
         sys.exit("Fill in the two TODO lines of alarm_level() first.")
     return float(level)
